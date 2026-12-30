@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""HD Vẽ Tay – dựng video vẽ tay du học từ kịch bản.
+"""FOX Vẽ Tay – dựng video vẽ tay từ kịch bản.
 
 Cách chạy:  python engine/lam_video.py job.json out/
 job.json:   {"id": "...", "script": "<kịch bản>", "voice": "auto:nam"}
@@ -28,7 +28,7 @@ SCX, SCY = 540, 830                       # tâm vùng nội dung trên màn hì
 SUB_Y = 1440
 VIEW0, VIEW1 = 300, 1372                   # phần bảng không bị dải tên phim và phụ đề che
 PER_CHAPTER = 8                           # tối đa số ô nội dung trên một bảng
-DEFAULT_PHONE = 'Hotline/Zalo: 0912 434 666'
+DEFAULT_PHONE = 'Hotline/Zalo: '
 GAP = 0.32                                # nghỉ giữa các ô
 OVERVIEW = 1.15                           # lùi máy xem toàn cảnh cuối chương (ngắn + có tiếng vút để không bị hẫng)
 LEAD = 0.25
